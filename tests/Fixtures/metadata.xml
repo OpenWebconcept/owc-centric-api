@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SYNTHETIC $metadata snapshot based on the field list from Roosendaal. Replace with the real snapshot in phase 1. -->
+<edmx:Edmx Version="4.0" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+  <edmx:DataServices>
+    <Schema Namespace="apiportalv02" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+      <EntityType Name="Zaakoverview">
+        <Property Name="Burgerservicenummer" Type="Edm.String" />
+        <Property Name="Naam" Type="Edm.String" />
+        <Property Name="Emailadres" Type="Edm.String" />
+        <Property Name="Zaaknr" Type="Edm.String" />
+        <Property Name="Zaaktype" Type="Edm.String" />
+        <Property Name="Zaakomschrijving" Type="Edm.String" />
+        <Property Name="Behandelaar" Type="Edm.String" />
+        <Property Name="Locatie" Type="Edm.String" />
+        <Property Name="Activiteit" Type="Edm.String" />
+        <Property Name="Soort_Monument" Type="Edm.String" />
+        <Property Name="Procedure" Type="Edm.String" />
+        <Property Name="Vergunning_Nodig" Type="Edm.String" />
+        <Property Name="Startdatum" Type="Edm.Date" />
+        <Property Name="Einddatum" Type="Edm.Date" />
+        <Property Name="Actuele_Status" Type="Edm.String" />
+        <Property Name="Verzenddatum_Ontvangstbevestiging" Type="Edm.Date" />
+        <Property Name="Publ_Aanvraag" Type="Edm.String" />
+        <Property Name="Publ_Besluit" Type="Edm.String" />
+        <Property Name="Publ_Verlengen" Type="Edm.String" />
+        <Property Name="Indicatie_Opschorting" Type="Edm.String" />
+        <Property Name="Opschorting_Start" Type="Edm.Date" />
+        <Property Name="Opschorting_Eind" Type="Edm.Date" />
+        <Property Name="Verlenging_AWB_Start" Type="Edm.Date" />
+        <Property Name="Verlenging_AWB_Eind" Type="Edm.Date" />
+        <Property Name="Verlenging_AMvB_Start" Type="Edm.Date" />
+        <Property Name="Verlenging_AMvB_Eind" Type="Edm.Date" />
+        <Property Name="Verzenddatum_Ontwerpbesluit" Type="Edm.Date" />
+        <Property Name="Publicatiedatum_Ontwerpbesluit" Type="Edm.Date" />
+        <Property Name="Einddatum_ter_inzage_legging_Ontwerpbesluit" Type="Edm.Date" />
+        <Property Name="Resultaat_Label" Type="Edm.String" />
+        <Property Name="Resultaatdatum" Type="Edm.Date" />
+        <Property Name="Besluit" Type="Edm.String" />
+        <Property Name="Einddatum_bezwaartermijn" Type="Edm.Date" />
+        <Property Name="Aantal_Bezwaren" Type="Edm.Int32" />
+        <Property Name="Legesbedrag" Type="Edm.String" />
+        <Property Name="Leges_Url" Type="Edm.String" />
+        <Property Name="Adviezen" Type="Edm.String" />
+      </EntityType>
+      <EntityContainer Name="Container">
+        <EntitySet Name="[apiportalv02].[Zaakoverview]" EntityType="apiportalv02.Zaakoverview" />
+      </EntityContainer>
+    </Schema>
+  </edmx:DataServices>
+</edmx:Edmx>

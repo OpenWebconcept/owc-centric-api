@@ -1,0 +1,11 @@
+parameters:
+    level: 6
+    phpVersion: 80100
+    paths:
+        - src
+    ignoreErrors:
+        -
+            message: '#(CMB2_Field|new_cmb2_box)#'
+            path: src/WordPress/SettingsProvider.php
+includes:
+    - vendor/szepeviktor/phpstan-wordpress/extension.neon
