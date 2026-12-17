@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-17
+
 ### Added
 
 - Client for the Centric Dataplatform maatwerkview (`[apiportalv02].[Zaakoverview]`).
