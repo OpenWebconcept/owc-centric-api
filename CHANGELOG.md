@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- A zaak with an Einddatum in the future is no longer considered afgerond.
+
 ## [0.1.0] - 2026-12-17
 
 ### Added

@@ -70,6 +70,22 @@ it('only belongs to the matching bsn, also when the view returns a number', func
         ->and((new Zaak([]))->belongsTo(''))->toBeFalse();
 });
 
+it('is only afgerond once the einddatum has been reached', function (?string $end, bool $expected) {
+    $zaak = new Zaak(['Einddatum' => $end]);
+
+    expect($zaak->isAfgerond(new DateTimeImmutable('2025-07-01')))->toBe($expected);
+})->with([
+    'past' => ['2025-06-30', true],
+    'today' => ['2025-07-01', true],
+    'future' => ['2025-07-02', false],
+    'none' => [null, false],
+]);
+
+it('compares the einddatum with the current date by default', function () {
+    expect((new Zaak(['Einddatum' => date('Y-m-d', strtotime('-2 days'))]))->isAfgerond())->toBeTrue()
+        ->and((new Zaak(['Einddatum' => date('Y-m-d', strtotime('+2 days'))]))->isAfgerond())->toBeFalse();
+});
+
 it('determines opschorting and verlenging at a moment', function () {
     $zaak = new Zaak([
         'Indicatie_Opschorting' => 'N',
