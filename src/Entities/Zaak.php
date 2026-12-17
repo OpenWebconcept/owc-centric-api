@@ -179,9 +179,15 @@ class Zaak extends Entity
         return $this->parsedAdviezen;
     }
 
-    public function isAfgerond(): bool
+    /**
+     * Whether the zaak has ended at the given moment. An Einddatum in the future does not count.
+     */
+    public function isAfgerond(?DateTimeImmutable $at = null): bool
     {
-        return $this->getValue('Einddatum') instanceof DateTimeImmutable;
+        $end = $this->getValue('Einddatum');
+        $at ??= new DateTimeImmutable('today');
+
+        return $end instanceof DateTimeImmutable && $end->format('Y-m-d') <= $at->format('Y-m-d');
     }
 
     /**
